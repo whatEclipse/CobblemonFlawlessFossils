@@ -2,11 +2,12 @@
   "required": true,
   "minVersion": "0.8",
   "package": "net.whateclipse.cobblemonflawlessfossils.mixin",
+  "refmap": "cobblemonff.refmap.json",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "FossilMachineBlockEntityMixin"
   ],
-  "client": [
-  ],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   },

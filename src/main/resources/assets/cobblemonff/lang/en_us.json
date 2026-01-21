@@ -1,5 +1,6 @@
 {
-  "itemGroup.cobblemonff": "Example Mod Tab",
-  "block.cobblemonff.example_block": "Example Block",
-  "item.cobblemonff.example_item": "Example Item"
+  "itemGroup.cobblemonff": "Cobblemon Flawless Fossils",
+  "item.cobblemonff.generic_fossil": "Generic Fossil",
+  "item.cobblemonff.shiny_fossil": "Shiny Fossil",
+  "item.cobblemonff.perfect_fossil": "Perfect Fossil"
 }

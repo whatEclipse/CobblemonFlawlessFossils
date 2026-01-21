@@ -10,6 +10,18 @@ group = mod_group_id
 
 repositories {
     mavenLocal()
+    maven {
+        name = "ParchmentMC"
+        url = "https://maven.parchmentmc.org"
+    }
+    maven {
+        name = "Kotlin for Forge"
+        url = "https://thedarkcolour.github.io/KotlinForForge/"
+    }
+    maven {
+        name = "Cobblemon"
+        url = "https://maven.impactdev.net/repository/development/"
+    }
 }
 
 base {
@@ -116,6 +128,18 @@ dependencies {
     // For more info:
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
+
+    implementation "thedarkcolour:kotlinforforge-neoforge:5.5.0"
+
+    // Cobblemon - compile-only for mixin access
+    compileOnly "com.cobblemon:neoforge:1.6.1+1.21.1"
+    annotationProcessor "org.spongepowered:mixin:0.8.5:processor"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.compilerArgs.add("-Amixin.off=false")
+    options.compilerArgs.add("-Amixin.refmap=cobblemonff.refmap.json")
+    options.compilerArgs.add("-Amixin.config=src/main/resources/cobblemonff.mixins.json")
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
